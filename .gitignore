@@ -1,0 +1,6 @@
+secret.key
+passwords.db
+.env
+passwords.csv
+__pycache__/
+*.pyc
